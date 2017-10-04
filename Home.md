@@ -1,1 +1,1 @@
-[https://github.com/smatsushima1/references/getting_ready.jpg]
+[https://github.com/smatsushima1/home/blob/master/references/getting_ready.jpg]
