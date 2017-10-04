@@ -1,5 +1,3 @@
-# Remap Caps Lock
-
 ### CentOS
 
 - search for "Tweak Tool" in the program finder

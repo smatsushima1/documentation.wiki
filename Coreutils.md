@@ -1,17 +1,15 @@
-# Data prep with coreutils
-
 ### Contents
 - [bypassing ssl](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#cut)
-- [**cut**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#cut)
-- [**cp**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#cp)
-- [**mv**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#mv)
-- [**wget**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#wget)
-- [**tar**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#tar)
-- [**unzip**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#unzip)
-- [**awk**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#awk)
-    - [**Printing words**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#printing-words)
-    - [**Printing columns**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#printing-columns)
-- [**Resources**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#resources)
+- [cut](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#cut)
+- [cp](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#cp)
+- [mv](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#mv)
+- [wget](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#wget)
+- [tar](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#tar)
+- [unzip](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#unzip)
+- [awk](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#awk)
+    - [Printing words](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#printing-words)
+    - [Printing columns](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#printing-columns)
+- [Resources](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#resources)
 
 ---
 ### Bypassing SSL
@@ -44,16 +42,16 @@ cp a 1/
     # a = file to be copied
     # 1/ = folder to be copied to
 ```
-This example assumes both **a** and **1/** are in the same folder, for more accurate description, use this notation to preserve the destination: ```cp ~/a ~/1/```
+This example assumes both a and 1/ are in the same folder, for more accurate description, use this notation to preserve the destination: ```cp ~/a ~/1/```
 
 To copy the entire directory into another directory:
 ```
 cp -r ~/1/ ~/2/
-    # -r = means recursive, as in everything in **1/** goes into **2/**
+    # -r = means recursive, as in everything in 1/ goes into 2/
     # ~/1/ = the folder to be copied
     # ~/2/ = the destination of the folder
 ```
-If in the same directory, the **~/** is not needed; they are only included for accuracy purposes.
+If in the same directory, the ~/ is not needed; they are only included for accuracy purposes.
 
 This copies the file into another name in the same directory:
 ```
@@ -223,9 +221,9 @@ awk -F, 'BEGIN{OFS="=";} {print $1, $2, $1}' file.csv
 ### Resources
 Link | Explanation
 --- | ---
-[**GNU Coreutils**](https://www.gnu.org/software/coreutils/manual/coreutils.html#toc-Basic-operations-1) | Expansive list documenting the usage of the GNU coreutils
-[**GNU Awk User Guide**](https://www.gnu.org/software/gawk/manual/html_node/index.html) | How to use awk
-[**Bash Reference Manual**](/references/bash_reference_manual.pdf) | PDF manual on bash
-[**OpenSSH Manual Pages**](https://www.openssh.com/manual.html) | Guide on SSH
+[GNU Coreutils](https://www.gnu.org/software/coreutils/manual/coreutils.html#toc-Basic-operations-1) | Expansive list documenting the usage of the GNU coreutils
+[GNU Awk User Guide](https://www.gnu.org/software/gawk/manual/html_node/index.html) | How to use awk
+[Bash Reference Manual](/references/bash_reference_manual.pdf) | PDF manual on bash
+[OpenSSH Manual Pages](https://www.openssh.com/manual.html) | Guide on SSH
 
 [Top](https://github.com/smatsushima1/home/blob/master/help_and_documentation/coreutils.md#data-prep-with-coreutils)

@@ -1,5 +1,6 @@
 ### Pick a project, passion is interesting
 - during interview: "I had a project that I was doing..."
+
 *nobody will hire you if you never had experience...*
 
 ### Build, deploy, share
@@ -8,7 +9,7 @@
 - check it into github, put it on resume, and make a good looking README file with title, badges
 
 ### Know community
-is the community
+- what is the community
 - where is it going?
 - any new updates?
 - ask questions
@@ -29,12 +30,14 @@ is the community
 - should know: knitr, markdown, pander, shiny, httr
 - nice to know: data.table (more for speed and performance, but complicated to write), doSNOW, testthat
 - cart, e1071, randomForest, ginnet, caret
+
 * have a preference: "I'm open to tibble, but right now I like data.table"
 
 ### Commit to open source
 - even tiny contributions are valid
 - participate as much as you can
 - read r style guide
+
 *every language needs documentation*
 
 ### Doing the job search
