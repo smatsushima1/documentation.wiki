@@ -1,21 +1,19 @@
-# Git - config, help, and documentation
-
 ### Contents
-- [**Configuration**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#configuration)
-- [**Create new repo from command line**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#create-new-repo-from-command-line)
-- [**Push an existing repo**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#push-an-existing-repo)
-- [**Reading submodules from cloned repos**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#reading-submodules-from-cloned-repos)
-- [**Working with same-name submodules**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#working-with-same-name-submodules)
-- [**Pushing a file too large**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#pushing-a-file-too-large)
-    - [**Removing file from commit history**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#removing-file-from-commit-history)
-    - [**Alternative: erasing commit history**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#alternative-erasing-commit-history)
-- [**Adding pictures/URLs to readmes**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#adding-picturesurls-to-readmes)
-- [**Adding links to headers**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#adding-links-to-headers)
-- [**Adding tables**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#adding-tables)
-- [**Merge conflicts**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#merge-conflicts)
-    - [**Remote repo, local repo, git pull attempt**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#remote-repo-local-repo-git-pull-attempt)
-    - [**Master branch, forked branch, pull request attempt**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#master-branch-forked-branch-pull-request-attempt)
-- [**Resources**](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#resources)
+- [Configuration](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#configuration)
+- [Create new repo from command line](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#create-new-repo-from-command-line)
+- [Push an existing repo](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#push-an-existing-repo)
+- [Reading submodules from cloned repos](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#reading-submodules-from-cloned-repos)
+- [Working with same-name submodules](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#working-with-same-name-submodules)
+- [Pushing a file too large](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#pushing-a-file-too-large)
+    [**Removing file from commit history](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#removing-file-from-commit-history)
+    [**Alternative: erasing commit history](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#alternative-erasing-commit-history)
+- [Adding pictures/URLs to readmes](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#adding-picturesurls-to-readmes)
+- [Adding links to headers](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#adding-links-to-headers)
+- [Adding tables](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#adding-tables)
+- [Merge conflicts](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#merge-conflicts)
+    - [Remote repo, local repo, git pull attempt](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#remote-repo-local-repo-git-pull-attempt)
+    - [Master branch, forked branch, pull request attempt](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#master-branch-forked-branch-pull-request-attempt)
+- [Resources](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#resources)
 
 ### Configuration
 After cloning a repo, navigate to the ```.git``` folder within its directory:
@@ -411,7 +409,7 @@ The full address starting with ```https:``` must be included for the link to wor
 ### Adding links to headers
 In order to create links within the page that reference to other parts of the same page like in the table of contents of this readme, simply click on the link icon next to any header of the readme file and use this as the path for the picture:
 
-![header_link](/pictures/header_link.png)
+[https://github.com/smatsushima1/references/header_link.png)
 
 [7. Pushing a file too large](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#7-pushing-a-file-too-large) will bring you to the previous section and the syntax is as follows:
 ```
