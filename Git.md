@@ -1,14 +1,14 @@
 ### Contents
 
-- [Configuration](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#configuration)
-- [Create new repo from command line](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#create-new-repo-from-command-line)
-- [Push an existing repo](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#push-an-existing-repo)
-- [Reading submodules from cloned repos](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#reading-submodules-from-cloned-repos)
-- [Working with same-name submodules](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#working-with-same-name-submodules)
-- [Pushing a file too large](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#pushing-a-file-too-large)
-    [Removing file from commit history](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#removing-file-from-commit-history)
-    [Alternative: erasing commit history](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#alternative-erasing-commit-history)
-- [Resources](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#resources)
+- [Configuration](https://github.com/smatsushima1/home/wiki/Git#configuration)
+- [Create new repo from command line](https://github.com/smatsushima1/home/wiki/Git#create-new-repo-from-command-line)
+- [Push an existing repo](https://github.com/smatsushima1/home/wiki/Git#push-an-existing-repo)
+- [Reading submodules from cloned repos](https://github.com/smatsushima1/home/wiki/Git#reading-submodules-from-cloned-repos)
+- [Working with same-name submodules](https://github.com/smatsushima1/home/wiki/Git#working-with-same-name-submodules)
+- [Pushing a file too large](https://github.com/smatsushima1/home/wiki/Git#pushing-a-file-too-large)
+    - [Removing file from commit history](https://github.com/smatsushima1/home/wiki/Git#removing-file-from-commit-history)
+    - [Alternative: erasing commit history](https://github.com/smatsushima1/home/wiki/Git#alternative-erasing-commit-history)
+- [Resources](https://github.com/smatsushima1/home/wiki/Git#resources)
 
 ---
 
@@ -35,7 +35,7 @@ Firewalls will prevent the above code from working, but inputting the code below
 git config --global http.sslverify false
 ```
 
-###### [Top](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#git---config-help-and-documentation)
+###### [Top](https://github.com/smatsushima1/home/wiki/Git#contents)
 
 ---
 
@@ -50,7 +50,7 @@ git remote add origin [REPO]
 git push -u origin master
 ```
 
-###### [Top](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#git---config-help-and-documentation)
+###### [Top](https://github.com/smatsushima1/home/wiki/Git#contents)
 
 ---
 
@@ -61,7 +61,7 @@ git remote add origin [REPO]
 git push -u origin master
 ```
 
-###### [Top](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#git---config-help-and-documentation)
+###### [Top](https://github.com/smatsushima1/home/wiki/Git#contents)
 
 ---
 
@@ -74,7 +74,7 @@ git submodule init
 git submodule update
 ```
 
-###### [Top](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#git---config-help-and-documentation)
+###### [Top](https://github.com/smatsushima1/home/wiki/Git#contents)
 
 ---
 
@@ -101,7 +101,7 @@ rm -rf [SUBMODULE_IN_QUESTION]
 
 At this point, the correct submod can be added to the main repo with no overlapping issues.
 
-###### [Top](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#git---config-help-and-documentation)
+###### [Top](https://github.com/smatsushima1/home/wiki/Git#contents)
 
 ---
 
@@ -138,7 +138,7 @@ Links to help solve this are as follows:
 - https://stackoverflow.com/questions/14969775/delete-all-git-commit-history
 - https://stackoverflow.com/questions/19573031/cant-push-to-github-because-of-large-file-which-i-already-deleted
 
-###### [Top](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#git---config-help-and-documentation)
+###### [Top](https://github.com/smatsushima1/home/wiki/Git#contents)
 
 ---
 
@@ -301,7 +301,7 @@ To https://github.com/smatsushima1/test.git
 nothing to commit, working directory clean
 ```
 
-###### [Top](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#git---config-help-and-documentation)
+###### [Top](https://github.com/smatsushima1/home/wiki/Git#contents)
 
 ---
 
@@ -423,7 +423,7 @@ Everything up-to-date
 
 It is imperative to note that the above step will erase the commit history. The ```git log``` action only shows one value instead of the many that were there before - meaning that there will be no previous commits to reference if trying to revert to an older version of the commit history. For this reason, this method isnt recommended unless absolutely necessary. 
 
-###### [Top](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#git---config-help-and-documentation)
+###### [Top](https://github.com/smatsushima1/home/wiki/Git#contents)
 
 ---
 
@@ -432,6 +432,5 @@ It is imperative to note that the above step will erase the commit history. The 
 Link | Explanation
 --- | ---
 [**Pro Git**](https://git-scm.com/book/en/v2) | Definitive book on the basics of Git
-[**Github syntax**](https://help.github.com/articles/basic-writing-and-formatting-syntax/) | Basic syntax rules
 
-###### [Top](https://github.com/smatsushima1/home/blob/master/help_and_documentation/git.md#git---config-help-and-documentation)
+###### [Top](https://github.com/smatsushima1/home/wiki/Git#contents)

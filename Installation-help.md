@@ -1,10 +1,10 @@
 ### Contents
 
-- [EPEL release](https://github.com/smatsushima1/home/blob/master/install.md#epel-release)
-- [Brother printer](https://github.com/smatsushima1/home/blob/master/install.md#brother-printer)
-- [Anaconda](https://github.com/smatsushima1/home/blob/master/install.md#anaconda)
-- [R](https://github.com/smatsushima1/home/blob/master/install.md#r)
-- [OS install tools](https://github.com/smatsushima1/home/blob/master/install.md#os-install-tools)
+- [EPEL release](https://github.com/smatsushima1/home/wiki/Installation-help#epel-release)
+- [Brother printer](https://github.com/smatsushima1/home/wiki/Installation-help#brother-printer)
+- [Anaconda](https://github.com/smatsushima1/home/wiki/Installation-help#anaconda)
+- [R](https://github.com/smatsushima1/home/wiki/Installation-help#r)
+- [OS install tools](https://github.com/smatsushima1/home/wiki/Installation-help#os-install-tools)
 
 ---
 
@@ -17,7 +17,7 @@ wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 yum localinstall -y epel-release-latest-*.noarch.rpm
 ```
 
-###### [Top](https://github.com/smatsushima1/home/blob/master/install.md#install)
+###### [Top](https://github.com/smatsushima1/home/wiki/Installation-help#contents)
 
 ---
 
@@ -41,7 +41,7 @@ gunzip linux-brprinter-installer-2.1.1-1.gz
 bash linux-brprinter-installer-2.1.1-1 HL-L2340DW
 ```
 
-###### [Top](https://github.com/smatsushima1/home/blob/master/install.md#install)
+###### [Top](https://github.com/smatsushima1/home/wiki/Installation-help#contents)
 
 ---
 
@@ -55,7 +55,7 @@ bash Anaconda3*.sh
 rm Anaconda3*.sh
 ```
 
-###### [Top](https://github.com/smatsushima1/home/blob/master/install.md#install)
+###### [Top](https://github.com/smatsushima1/home/wiki/Installation-help#contents)
 
 ---
 
@@ -83,7 +83,7 @@ wget https://download1.rstudio.org/rstudio-1.0.143-x86_64.rpm
 yum install -y rstudio*.rpm
 ```
 
-###### [Top](https://github.com/smatsushima1/home/blob/master/install.md#install)
+###### [Top](https://github.com/smatsushima1/home/wiki/Installation-help#contents)
 
 ---
 
@@ -95,4 +95,4 @@ yum install -y rstudio*.rpm
 - [magic jelly bean key finder](https://www.magicaljellybean.com/) - for finding
   Windows 10 and Office keys
 
-###### [Top](https://github.com/smatsushima1/home/blob/master/install.md#install)
+###### [Top](https://github.com/smatsushima1/home/wiki/Installation-help#contents)
