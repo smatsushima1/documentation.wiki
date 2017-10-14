@@ -1,1 +1,1 @@
-[[/references/getting_ready.PNG]]
+[[/references/getting_ready.jpg]]
