@@ -1,6 +1,5 @@
 ### Contents
 
-- [Configuration](https://github.com/smatsushima1/home/wiki/Git#configuration)
 - [Create new repo from command line](https://github.com/smatsushima1/home/wiki/Git#create-new-repo-from-command-line)
 - [Push an existing repo](https://github.com/smatsushima1/home/wiki/Git#push-an-existing-repo)
 - [Reading submodules from cloned repos](https://github.com/smatsushima1/home/wiki/Git#reading-submodules-from-cloned-repos)
@@ -9,33 +8,6 @@
     - [Removing file from commit history](https://github.com/smatsushima1/home/wiki/Git#removing-file-from-commit-history)
     - [Alternative: erasing commit history](https://github.com/smatsushima1/home/wiki/Git#alternative-erasing-commit-history)
 - [Resources](https://github.com/smatsushima1/home/wiki/Git#resources)
-
----
-
-### Configuration
-
-After cloning a repo, navigate to the ```.git``` folder within its directory:
-
-```
-cd [REPO]/.git/
-```
-
-Configure the username, password, and credential timer after cloning any repo. The credential timer allows the system to save the username and password information for a specified amount of time. The code below changes that number to ```30000``` or 30,000 seconds:
-
-```
-git config --global user.name "smatsushima1"
-git config --global user.email smatsushima1@gmail.com
-git config --global push.default simple
-git config credential.helper 'cache --timeout=30000'
-```
-
-Firewalls will prevent the above code from working, but inputting the code below will bypass this:
-
-```
-git config --global http.sslverify false
-```
-
-###### [Top](https://github.com/smatsushima1/home/wiki/Git#contents)
 
 ---
 
