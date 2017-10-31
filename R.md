@@ -1,7 +1,16 @@
 ### Contents
 
+- [Hexidecimal colors](https://github.com/smatsushima1/home/wiki/R#hexidecimal-colors)
 - [Multiple dnorms on same graph](https://github.com/smatsushima1/home/wiki/R#multiple-dnorms-on-same-graph)
 - [Horizontal bar graph](https://github.com/smatsushima1/home/wiki/R#horizontal-bar-graph)
+
+---
+
+### Hexidecimal colors
+
+[[/references/r_01.png]]
+
+---
 
 ### Multiple dnorms on same graph
 
@@ -27,7 +36,7 @@ legend("topright",
        col=c("black", "red"))
 ```
 
-[[/references/r_01.png]]
+[[/references/r_02.png]]
 
 ---
 
@@ -68,6 +77,6 @@ ggplot(data = df, aes(x = Outcome, y = Number, fill = Outcome)) +
         plot.title = element_text(face = "bold", size = 20, hjust = 0.5))
 ```
 
-[[/references/r_02.png]]
+[[/references/r_03.png]]
 
 ###### [Top](https://github.com/smatsushima1/home/wiki/R#contents)
