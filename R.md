@@ -27,7 +27,7 @@ legend("topright",
        col=c("black", "red"))
 ```
 
-[[/references/r_multiple_dnorms.png]]
+[[/references/r_01.png]]
 
 ---
 
@@ -56,18 +56,18 @@ ggplot(data = df, aes(x = Outcome, y = Number, fill = Outcome)) +
   ggtitle(chart_title) +
   coord_flip() +
   geom_bar(stat = "identity") +
-  scale_fill_manual(values = c("#FF3333", "#33CC00", "#3333FF")) +
   scale_y_continuous(breaks = pretty_breaks()) +
+  scale_fill_manual(values = c("#FF3333", "#3333FF", "#33CC00")) +
+  scale_x_discrete(limits = c("No", "Yes", "Total")) +
   theme_classic() +
   theme(legend.position = "none",
         axis.title.x = element_blank(),
         axis.title.y = element_blank(),
-        plot.title = element_text(hjust = 0.5))
-    
-#  geom_text(aes(label = Outcome),
-#            size = 5,
-#            fontface = "bold",
-#            position = position_stack(vjust = 0.5)) +
+        axis.text.x = element_text(face = "bold", size = 20),
+        axis.text.y = element_text(face = "bold", size = 20),
+        plot.title = element_text(face = "bold", size = 20, hjust = 0.5))
 ```
+
+[[/references/r_02.png]]
 
 ###### [Top](https://github.com/smatsushima1/home/wiki/R#contents)
