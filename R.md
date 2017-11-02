@@ -4,7 +4,7 @@
 - [Multiple dnorms on same graph](https://github.com/smatsushima1/home/wiki/R#multiple-dnorms-on-same-graph)
 - [Horizontal bar graph](https://github.com/smatsushima1/home/wiki/R#horizontal-bar-graph)
 - [Pie chart](https://github.com/smatsushima1/home/wiki/R#pie-chart)
-- [Over
+- [Emphasizing specific plot points](https://github.com/smatsushima1/home/wiki/R#emphasizing-specific-plot-points)
 
 ---
 
@@ -104,7 +104,7 @@ ggplot(data = df, aes(x = "", y = y_axis, fill = x_axis)) +
 
 ---
 
-### Overriding other plot points
+### Emphasizing specific plot points
 
 *Override plot point to add size and emphasis to special points*
 
