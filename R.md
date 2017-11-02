@@ -3,6 +3,8 @@
 - [Hexidecimal colors](https://github.com/smatsushima1/home/wiki/R#hexidecimal-colors)
 - [Multiple dnorms on same graph](https://github.com/smatsushima1/home/wiki/R#multiple-dnorms-on-same-graph)
 - [Horizontal bar graph](https://github.com/smatsushima1/home/wiki/R#horizontal-bar-graph)
+- [Pie chart](https://github.com/smatsushima1/home/wiki/R#pie-chart)
+- [Over
 
 ---
 
@@ -58,13 +60,13 @@ sys_date <- format(sys_date, format = "%m-%d-%Y")
 chart_title <- "Chart made on"
 chart_title <- paste(chart_title, sys_date)
 
-df <- data.frame(Outcome = c("No", "Yes", "Total"),
-                 Number = c(no, yes, total))
+df <- data.frame(x_axis = c("No", "Yes", "Total"),
+                 y_axis = c(no, yes, total))
 
-ggplot(data = df, aes(x = Outcome, y = Number, fill = Outcome)) +
+ggplot(data = df, aes(x = x_axis, y = y_axis, fill = x_axis)) +
+  geom_bar(stat = "identity") +
   ggtitle(chart_title) +
   coord_flip() +
-  geom_bar(stat = "identity") +
   scale_y_continuous(breaks = pretty_breaks()) +
   scale_fill_manual(values = c("#FF3333", "#3333FF", "#33CC00")) +
   scale_x_discrete(limits = c("No", "Yes", "Total")) +
@@ -78,5 +80,49 @@ ggplot(data = df, aes(x = Outcome, y = Number, fill = Outcome)) +
 ```
 
 [[/references/r_03.png]]
+
+---
+
+### Pie chart
+
+```r
+library(ggplot2)
+library(scales)
+
+x <- 2
+
+df <- data.frame(x_axis = c("good", "bad"),
+                 y_axis = c(100, 0))
+
+ggplot(data = df, aes(x = "", y = y_axis, fill = x_axis)) +
+  geom_bar(width = 1, stat = "identity") +
+  coord_polar("y", start = 0) +
+  scale_fill_manual(values = c("#3333FF", "#33CC00"))
+```
+
+[[/references/r_04.png]]
+
+---
+
+### Overriding other plot points
+
+*Override plot point to add size and emphasis to special points*
+
+```r
+library(ggplot2)
+library(scales)
+
+df3 <- data.frame(x_axis = 1:5,
+                  y_axis = 6:10)
+
+df4 <- data.frame(x_axis_2 = 4:5,
+                  y_axis_2 = 9:10)
+
+ggplot(data = df3, aes(x = x_axis, y = y_axis)) +
+  geom_point(color = 'green') +
+  geom_point(data = df4, aes(x = x_axis_2, y = y_axis_2), color = 'red', size = 3)
+```
+
+[[/references/r_05.png]]
 
 ###### [Top](https://github.com/smatsushima1/home/wiki/R#contents)
