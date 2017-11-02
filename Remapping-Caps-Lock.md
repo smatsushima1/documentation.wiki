@@ -1,10 +1,20 @@
 ### CentOS
 
+With Gnome desktop:
+
 - search for "Tweak Tool" in the program finder
 - open "Tweak Tool"
 - select "Typing" (along the left)
 - select "Caps Lock key behavior"
 - choose desired option
+
+### Ubuntu
+
+With Cinnamon desktop:
+
+- Menu > Preferences > Keyboard
+- Layouts > Options
+- Caps Lock key behavior > [SELECT_CHOICE]
 
 ### [Windows](https://commons.lbl.gov/display/~jwelcher@lbl.gov/Making+Caps+Lock+a+Control+Key)
 
