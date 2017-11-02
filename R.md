@@ -97,7 +97,7 @@ df <- data.frame(x_axis = c("good", "bad"),
 ggplot(data = df, aes(x = "", y = y_axis, fill = x_axis)) +
   geom_bar(width = 1, stat = "identity") +
   coord_polar("y", start = 0) +
-  scale_fill_manual(values = c("#3333FF", "#33CC00"))
+  scale_fill_manual(values = ifelse(x == 2, c("#3333FF", "#33CC00"), c("#FF3333", "#33CC00")))
 ```
 
 [[/references/r_04.png]]
