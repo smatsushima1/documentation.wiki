@@ -106,7 +106,7 @@ ggplot(data = df, aes(x = "", y = y_axis, fill = x_axis)) +
 
 ### Emphasizing specific plot points
 
-*Override plot point to add size and emphasis to special points*
+*Override plot points to add size and emphasis to others*
 
 ```r
 library(ggplot2)
