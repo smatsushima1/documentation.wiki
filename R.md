@@ -120,13 +120,14 @@ df2 <- data.frame(x_axis = 4:5,
                   y_axis = 9:10,
                   value = "red", "red")
 
-ggplot(data = df3, aes(x = x_axis, y = y_axis, color = value)) +
+ggplot(data = df, aes(x = x_axis, y = y_axis, color = value)) +
   geom_point() +
-  geom_point(data = df4, aes(x = x_axis, y = y_axis), size = 5) +
+  geom_point(data = df2, aes(x = x_axis, y = y_axis), size = 5) +
   labs(title = "Emphasize Chart", x = "x_axis title", y = "y_axis title", color = "Legend") +
   scale_color_manual(values = c("#3333FF", "#FF3333"),
                      labels = c("1st Layer", "2nd Layer")) +
   theme(legend.position = c(.10, .90),
+        legend.background = element_rect(color = "black", size = 1),
         plot.title = element_text(hjust = 0.5)) +
   guides(color = guide_legend(override.aes = list(size = c(1, 5))))
 ```
